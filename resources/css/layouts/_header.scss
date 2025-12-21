@@ -1,9 +1,9 @@
-@use '../abstracts';
+@use '../base/helpers';
 @use '../base';
 
 header {
   z-index: 1;
-  @include abstracts.dropdown-above-header;
+  @include helpers.dropdown-above-header;
 }
 
 .site-name {

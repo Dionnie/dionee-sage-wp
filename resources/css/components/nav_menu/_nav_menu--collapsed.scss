@@ -1,6 +1,6 @@
-@use '../../abstracts';
 @use 'mixins';
 @use 'variables';
+@use '../../base/breakpoints';
 
 ul.primary-navigation.collapsed {
   background-color: #003345;
@@ -11,7 +11,7 @@ ul.primary-navigation.collapsed {
   left: 0;
   right: 0;
 
-  @include abstracts.rwd(1180) {
+  @include breakpoints.rwd(1180) {
     display: none;
   }
 

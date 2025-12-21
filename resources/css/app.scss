@@ -1,24 +1,20 @@
-@use 'base';
-
-@use 'animate.css';
-@use 'abstracts';
-
+@use 'base/colors' as colors;
 @use 'components';
 @use 'layouts';
 @include layouts.sticky-footer;
 
 $menu-padding: 0px;
 a {
-  color: base.$colors-primary;
+  color: colors.$primary;
   text-decoration: none;
   &:hover {
-    color: base.$colors-primary-dark;
+    color: colors.$primary-dark;
   }
 }
 
 :focus {
   outline: none;
-  box-shadow: 0 0 0 3px base.$colors-primary-dark;
+  box-shadow: 0 0 0 3px colors.$primary-dark;
 }
 
 /*Mega*/

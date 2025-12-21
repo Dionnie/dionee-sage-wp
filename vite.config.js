@@ -1,10 +1,13 @@
+import inject from '@rollup/plugin-inject';
 import { wordpressPlugin, wordpressThemeJson } from '@roots/vite-plugin';
 import laravel from 'laravel-vite-plugin';
 import { defineConfig } from 'vite';
-import inject from '@rollup/plugin-inject';
 
 export default defineConfig({
   base: '/app/themes/sage/public/build/',
+  css: {
+    devSourcemap: true,
+  },
   plugins: [
     inject({
       jQuery: 'jquery',

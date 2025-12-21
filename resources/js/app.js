@@ -1,9 +1,10 @@
-import.meta.glob(['../images/**', '../fonts/**']);
 import 'bootstrap';
+import 'instant.page';
+import.meta.glob(['../images/**', '../fonts/**']);
 
 import { animateHover } from './animate-hover.js';
-import { adjustSubMenu } from './tippy.js';
 import { adjustCaret } from './caret.js';
+import { adjustSubMenu } from './tippy.js';
 
 jQuery(document).ready(function ($) {
   adjustSubMenu();
