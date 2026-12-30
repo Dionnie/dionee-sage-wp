@@ -1,31 +1,39 @@
-<p align="center">
-  <a href="https://roots.io/sage/"><img alt="Sage" src="https://cdn.roots.io/app/uploads/logo-sage.svg" height="100"></a>
-</p>
+# Custom WordPress Theme (Roots Sage 11 + Vite + Bootstrap 5)
 
-<p align="center">
-  <a href="https://packagist.org/packages/roots/sage"><img alt="Packagist Installs" src="https://img.shields.io/packagist/dt/roots/sage?label=projects%20created&colorB=2b3072&colorA=525ddc&style=flat-square"></a>
-  <a href="https://github.com/roots/sage/actions/workflows/main.yml"><img alt="Build Status" src="https://img.shields.io/github/actions/workflow/status/roots/sage/main.yml?branch=main&logo=github&label=CI&style=flat-square"></a>
-  <a href="https://bsky.app/profile/roots.dev"><img alt="Follow roots.dev on Bluesky" src="https://img.shields.io/badge/follow-@roots.dev-0085ff?logo=bluesky&style=flat-square"></a>
-</p>
+A custom WordPress starter theme built on **Roots Sage 11** — bringing **Laravel Blade templating**, **Vite 6 asset bundling**, **Bootstrap 5**, and **Sass** into modern WordPress engineering.
 
-# Sage
+---
 
-**Advanced hybrid WordPress starter theme with Laravel Blade and Tailwind CSS**
+## What is Sage? (For Non-Technical & Non-WP Reviewers)
 
-- 🔧 Clean, efficient theme templating with Laravel Blade
-- ⚡️ Modern front-end development workflow powered by Vite
-- 🎨 Out of the box support for Tailwind CSS
-- 🚀 Harness the power of Laravel with [Acorn integration](https://github.com/roots/acorn)
-- 📦 Block editor support built-in
+If you haven't worked with **Roots Sage** before: standard WordPress themes mix HTML, database queries, and PHP logic together in the same files, which gets hard to maintain as a site grows.
 
-Sage brings proper PHP templating and modern JavaScript tooling to WordPress themes. Write organized, component-based code using Laravel Blade, enjoy instant builds and CSS hot-reloading with Vite, and leverage Laravel's robust feature set through Acorn.
+**Sage** is an open-source starter theme that applies **Laravel's modern MVC-style architecture** to WordPress:
+- **Cleaner Templates (Blade):** Separates presentation markup from backend PHP logic.
+- **Modern Frontend Build (Vite 6):** Compiles Sass and JavaScript into fast, optimized production bundles instead of loading bulky unoptimized scripts.
+- **Built-In Localization (i18n):** Automated translation scripts (`wp i18n`) for multilingual websites.
 
-[Read the docs to get started](https://roots.io/sage/docs/installation/)
+---
 
-## Sponsors
+## Technical Stack & Customizations
 
-Sage is an open source project and completely free to use. If you've benefited from our projects and would like to support our future endeavors, [please consider sponsoring us](https://github.com/sponsors/roots).
+- **Theme Framework:** Roots Sage 11 (Acorn / Laravel Blade templates)
+- **Build Tooling:** Vite 6 (`vite`, `@roots/vite-plugin`, `laravel-vite-plugin`), Node `>=20`
+- **Frontend UI:** Bootstrap 5.3, Sass, `@floating-ui/dom`, `animate.css`, `instant.page` (prefetching for faster perceived navigation)
+- **i18n Workflow:** Preconfigured npm scripts for `.pot`, `.po`, `.mo`, and JSON translation generation
 
-<div align="center">
-<a href="https://carrot.com/"><img src="https://cdn.roots.io/app/uploads/carrot.svg" alt="Carrot" width="120" height="90"></a> <a href="https://wordpress.com/"><img src="https://cdn.roots.io/app/uploads/wordpress.svg" alt="WordPress.com" width="120" height="90"></a> <a href="https://worksitesafety.ca/careers/"><img src="https://cdn.roots.io/app/uploads/worksite-safety.svg" alt="Worksite Safety" width="120" height="90"></a> <a href="https://40q.agency/"><img src="https://cdn.roots.io/app/uploads/40q.svg" alt="40Q" width="120" height="90"></a> <a href="https://www.itineris.co.uk/"><img src="https://cdn.roots.io/app/uploads/itineris.svg" alt="Itineris" width="120" height="90"></a> <a href="https://bonsai.so/"><img src="https://cdn.roots.io/app/uploads/bonsai.svg" alt="Bonsai" width="120" height="90"></a>
-</div>
+---
+
+## Local Setup
+
+```bash
+# Install PHP & Node dependencies (Node >= 20 required)
+composer install
+npm install
+
+# Start Vite dev server
+npm run dev
+
+# Build production assets
+npm run build
+```
